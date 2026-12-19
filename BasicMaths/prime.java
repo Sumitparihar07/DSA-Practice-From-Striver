@@ -14,5 +14,7 @@ public class prime {
         
         if(b==true) System.out.println(n +" is prime number");
         else System.out.println(n+" is not a prime Number");
+
+        sc.close();
     }
 }

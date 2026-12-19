@@ -18,6 +18,8 @@ public class reverseNumber {
         System.out.println("Enter the Number");
         int n=sc.nextInt();
         System.out.println(afterCheck(n));
+        
+        sc.close();
     }
 
 }

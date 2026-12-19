@@ -20,6 +20,7 @@ public class countDigits{
         Scanner sc=new Scanner(System.in);
         System.out.println("Enter the number:");
         int n=sc.nextInt();
+        sc.close();
         
         System.out.println(digits(n));
         System.out.println(usingLog(n));

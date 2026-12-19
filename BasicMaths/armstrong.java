@@ -23,6 +23,7 @@ public class armstrong {
         Scanner sc=new Scanner(System.in);
         System.out.println("Enter the number to check:");
         int n=sc.nextInt();
+        sc.close();
         System.out.println(checkArmstrong(n));
 
     }

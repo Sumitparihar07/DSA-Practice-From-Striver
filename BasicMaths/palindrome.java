@@ -21,5 +21,6 @@ public class palindrome {
         System.out.println("Enter the Number:");
         int n=sc.nextInt();
         System.out.println(checkPalindrome(n));
+        sc.close();
     }
 }
