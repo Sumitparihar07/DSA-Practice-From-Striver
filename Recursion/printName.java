@@ -1,20 +1,15 @@
-
-public class PrintingName {
-
+public class printName {
     static void Name(int count){
         String name="Sumit";
-        
-        if(count>5){
-            return;
-        }
+        if(count==6) return;
         System.out.println(name);
-        
 
         Name(count+1);
-    }
-    public static void main(String[] args){
 
+    }
+
+    void main(){
         Name(1);
-
     }
+    
 }
